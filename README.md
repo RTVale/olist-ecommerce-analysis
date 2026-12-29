@@ -2,6 +2,24 @@
 
 **Intermediate data analyst portfolio project** | Python / pandas • SQL (CTEs & window functions) • Power BI / DAX
 
+## Dataset Access
+
+The original dataset is available on Kaggle:
+
+[Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+Due to file size limitations, the original and cleaned datasets are not included in this repository.
+
+To reproduce the analysis:
+
+1. Download the original dataset from Kaggle.
+2. Extract the required CSV files into the `SourceData` folder.
+3. Execute the Jupyter Notebook to clean, transform, and generate the analytical datasets.
+4. Import the generated SQL staging tables into Microsoft SQL Server.
+5. Execute the SQL queries and open the Power BI project.
+
+The dataset is attributed to Olist under the CC BY-NC-SA 4.0 license.
+
 ## Business problem
 
 Analyze historical e-commerce delivery operations, identify geographic and seller-order risk, compare reviews by delivery outcome, reconcile recorded payments and measure mature 90-day observed repeat-purchase cohorts.
